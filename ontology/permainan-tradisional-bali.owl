@@ -1,0 +1,1241 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali/"
+     xml:base="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:permainan-tradisional-bali="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#dimainkanDi -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#dimainkanDi">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Lokasi"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#dimainkanOleh -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#dimainkanOleh">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#dimainkanPadaWaktu -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#dimainkanPadaWaktu">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#WaktuBermain"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#memilikiIringan -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#memilikiIringan">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Iringan"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#memilikiJenisKelamin -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#memilikiJenisKelamin">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#JenisKelamin"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#memilikiKelompokUsia -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#memilikiKelompokUsia">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#KelompokUsia"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#memilikiNilai -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#memilikiNilai">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Nilai"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#menggunakanPeralatan -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#menggunakanPeralatan">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#namaPermainan -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#namaPermainan">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Iringan -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Iringan"/>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#IringanInstrumental -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#IringanInstrumental">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Iringan"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#IringanVokal -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#IringanVokal">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Iringan"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#JenisKelamin -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#JenisKelamin"/>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#KelompokUsia -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#KelompokUsia"/>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Lokasi -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Lokasi"/>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Nilai -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Nilai"/>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiBudaya -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiBudaya">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Nilai"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiPendidikan -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiPendidikan">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Nilai"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiSosial -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiSosial">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Nilai"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#namaPermainan"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#WaktuBermain -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#WaktuBermain"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Batu_kecil -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Batu_kecil">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Batu_pelempar -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Batu_pelempar">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Batu_pipih -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Batu_pipih">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Biji_buah-buahan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Biji_buah-buahan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Biji_sawo_kecil -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Biji_sawo_kecil">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Buah_es -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Buah_es">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Buah_jeruk -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Buah_jeruk">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Ceroring -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Ceroring">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Daun_pandan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Daun_pandan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Gamelan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Gamelan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#IringanInstrumental"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Gangsing -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Gangsing">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Gotong_royong -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Gotong_royong">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiSosial"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Guak_Ngalih_Taluh -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Guak_Ngalih_Taluh">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Lantai_rumah"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Guak_Ngalih_Taluh"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Malam_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Pagi_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Siang_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_berhitung"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_ketelitian"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Biji_sawo_kecil"/>
+        <permainan-tradisional-bali:namaPermainan>Guak Ngalih Taluh</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Lokasi"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Jalanan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Jalanan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Lokasi"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Juru_Pencar -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Juru_Pencar">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Lapangan_terbuka"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Juru_Pencar"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Malam_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:memilikiIringan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Nyanyian"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_ketekunan"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Toleransi"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Warisan_turun-temurun"/>
+        <permainan-tradisional-bali:namaPermainan>Juru Pencar</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Kebersamaan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Kebersamaan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiSosial"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Kejujuran -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Kejujuran">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiSosial"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Kerja_sama -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Kerja_sama">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiSosial"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Keuletan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Keuletan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiPendidikan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#JenisKelamin"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Lantai_rumah -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Lantai_rumah">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Lokasi"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Lapangan_terbuka -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Lapangan_terbuka">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Lokasi"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Macepetan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Macepetan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Jalanan"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Macepetan"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Malam_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:memilikiIringan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Nyanyian"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Kerja_sama"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Solidaritas"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sportivitas"/>
+        <permainan-tradisional-bali:namaPermainan>Macepetan</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Macingklak -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Macingklak">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Macingklak"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Malam_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Pagi_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Siang_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Batu_kecil"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Biji_buah-buahan"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Buah_es"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Buah_jeruk"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Ceroring"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Potongan_lidi"/>
+        <permainan-tradisional-bali:namaPermainan>Macingklak</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Maciwa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Maciwa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Maciwa"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Pagi_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Siang_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Kejujuran"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Batu_kecil"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Biji_sawo_kecil"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Papan"/>
+        <permainan-tradisional-bali:namaPermainan>Maciwa</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Madul-dulan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Madul-dulan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Madul-dulan"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Pagi_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Siang_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Gotong_royong"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Kejujuran"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Batu_kecil"/>
+        <permainan-tradisional-bali:namaPermainan>Madul-dulan</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Maengkeb-engkeban_lidi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Maengkeb-engkeban_lidi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Maengkeb-engkeban_lidi"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_ketelitian"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Potongan_lidi"/>
+        <permainan-tradisional-bali:namaPermainan>Maengkeb-engkeban lidi</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Magangsing -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Magangsing">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Magangsing"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Malam_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Pagi_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Siang_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Kebersamaan"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Warisan_turun-temurun"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Gangsing"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sodo"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Tali"/>
+        <permainan-tradisional-bali:namaPermainan>Magangsing</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Magoak-goakan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Magoak-goakan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Magoak-goakan"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Malam_Hari"/>
+        <permainan-tradisional-bali:memilikiIringan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Gamelan"/>
+        <permainan-tradisional-bali:memilikiIringan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Nyanyian"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Warisan_turun-temurun"/>
+        <permainan-tradisional-bali:namaPermainan>Magoak-goakan</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Majangkrik-jangkrikan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Majangkrik-jangkrikan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Majangkrik-jangkrikan"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Malam_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Siang_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Kebersamaan"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Solidaritas"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Warisan_turun-temurun"/>
+        <permainan-tradisional-bali:namaPermainan>Majangkrik-jangkrikan</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Makebo-keboan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Makebo-keboan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Jalanan"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Makebo-keboan"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Gotong_royong"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Kerja_sama"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Toleransi"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Pelepah_daun_pisang"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Tali"/>
+        <permainan-tradisional-bali:namaPermainan>Makebo-keboan</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Makering-keringan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Makering-keringan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Makering-keringan"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Pagi_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_konsentrasi"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_strategi"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Tiang_rumah"/>
+        <permainan-tradisional-bali:namaPermainan>Makering-keringan</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Malam_Hari -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Malam_Hari">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#WaktuBermain"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Malih-alihan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Malih-alihan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Malih-alihan"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Malam_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Kejujuran"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sportivitas"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Warisan_turun-temurun"/>
+        <permainan-tradisional-bali:namaPermainan>Malih-alihan</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Maloceng-locengan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Maloceng-locengan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Maloceng-locengan"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Malam_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Pagi_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Siang_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Toleransi"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Ranting_bambu"/>
+        <permainan-tradisional-bali:namaPermainan>Maloceng-locengan</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Mapoh-pohan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Mapoh-pohan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Mapoh-pohan"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Pagi_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Siang_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:memilikiIringan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Nyanyian"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Warisan_turun-temurun"/>
+        <permainan-tradisional-bali:namaPermainan>Mapoh-pohan</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Masempyar -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Masempyar">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Lantai_rumah"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Masempyar"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Siang_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_berhitung"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_kesabaran"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_ketekunan"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Batu_kecil"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Biji_sawo_kecil"/>
+        <permainan-tradisional-bali:namaPermainan>Masempyar</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Matembing -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Matembing">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Matembing"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Batu_pelempar"/>
+        <permainan-tradisional-bali:namaPermainan>Matembing</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_berhitung -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_berhitung">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiPendidikan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_kedisiplinan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_kedisiplinan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiPendidikan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_kesabaran -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_kesabaran">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiPendidikan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_keseimbangan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_keseimbangan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiPendidikan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_ketekunan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_ketekunan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiPendidikan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_ketelitian -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_ketelitian">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiPendidikan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_konsentrasi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_konsentrasi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiPendidikan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_strategi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_strategi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiPendidikan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Nyanyian -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Nyanyian">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#IringanVokal"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Pagi_Hari -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Pagi_Hari">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#WaktuBermain"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Pande -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Pande">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Pande"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Pagi_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Kerja_sama"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_keseimbangan"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Batu_pipih"/>
+        <permainan-tradisional-bali:namaPermainan>Pande</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Papan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Papan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Pelepah_daun_pisang -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Pelepah_daun_pisang">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Penyu_Mataluh -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Penyu_Mataluh">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Penyu_Mataluh"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Malam_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Siang_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:memilikiIringan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Nyanyian"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Melatih_kedisiplinan"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Toleransi"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Batu_kecil"/>
+        <permainan-tradisional-bali:namaPermainan>Penyu Mataluh</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Perempuan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Perempuan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#JenisKelamin"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Guak_Ngalih_Taluh -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Guak_Ngalih_Taluh">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Perempuan"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Juru_Pencar -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Juru_Pencar">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Perempuan"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Macepetan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Macepetan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Dewasa"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Macingklak -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Macingklak">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Perempuan"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Dewasa"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Maciwa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Maciwa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Perempuan"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Dewasa"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Madul-dulan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Madul-dulan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Maengkeb-engkeban_lidi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Maengkeb-engkeban_lidi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Perempuan"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Magangsing -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Magangsing">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Dewasa"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Magoak-goakan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Magoak-goakan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Perempuan"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Majangkrik-jangkrikan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Majangkrik-jangkrikan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Dewasa"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Makebo-keboan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Makebo-keboan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Makering-keringan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Makering-keringan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Perempuan"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Malih-alihan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Malih-alihan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Perempuan"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Maloceng-locengan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Maloceng-locengan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Perempuan"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Dewasa"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Mapoh-pohan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Mapoh-pohan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Perempuan"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Masempyar -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Masempyar">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Perempuan"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Matembing -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Matembing">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Perempuan"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Pande -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Pande">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Penyu_Mataluh -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Penyu_Mataluh">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Perempuan"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Potongan_lidi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Potongan_lidi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Ranting_bambu -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Ranting_bambu">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Siang_Hari -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Siang_Hari">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#WaktuBermain"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sodo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sodo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Solidaritas -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Solidaritas">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiSosial"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#WaktuBermain"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sportivitas -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sportivitas">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiSosial"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Tali -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Tali">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Tamiang -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Tamiang">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Tempat_upacara -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Tempat_upacara">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Lokasi"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Tiang_rumah -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Tiang_rumah">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peralatan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Toleransi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Toleransi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiSosial"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#KelompokUsia"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Dewasa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Dewasa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#KelompokUsia"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#KelompokUsia"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Warisan_turun-temurun -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Warisan_turun-temurun">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#NilaiBudaya"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Makare/Mageret/Perang_Pandan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Makare/Mageret/Perang_Pandan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#PermainanTradisional"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Halaman_bermain"/>
+        <permainan-tradisional-bali:dimainkanDi rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Tempat_upacara"/>
+        <permainan-tradisional-bali:dimainkanOleh rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Makare/Mageret/Perang_Pandan"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Siang_Hari"/>
+        <permainan-tradisional-bali:dimainkanPadaWaktu rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Sore_Hari"/>
+        <permainan-tradisional-bali:memilikiIringan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Gamelan"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Keuletan"/>
+        <permainan-tradisional-bali:memilikiNilai rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Warisan_turun-temurun"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Daun_pandan"/>
+        <permainan-tradisional-bali:menggunakanPeralatan rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Tamiang"/>
+        <permainan-tradisional-bali:namaPermainan>Makare/Mageret/Perang Pandan</permainan-tradisional-bali:namaPermainan>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Makare/Mageret/Perang_Pandan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta_Makare/Mageret/Perang_Pandan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Peserta"/>
+        <permainan-tradisional-bali:memilikiJenisKelamin rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Laki-laki"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Anak-anak"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Dewasa"/>
+        <permainan-tradisional-bali:memilikiKelompokUsia rdf:resource="http://www.semanticweb.org/aryaadiguna/ontologies/2026/7/permainan-tradisional-bali#Usia_Remaja"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
